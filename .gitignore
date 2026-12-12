@@ -5,6 +5,7 @@ local.properties
 **/build/
 outputs/
 *.hprof
+.local
 
 .kotlin/
 __pycache__/
